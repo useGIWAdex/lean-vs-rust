@@ -1,0 +1,11 @@
+name = "relay"
+version = "0.1.0"
+defaultTargets = ["Relay"]
+
+[[require]]
+name = "lean-svm"
+git = "https://github.com/aeyakovenko/lean-svm.git"
+rev = "25f0dc1e6e7f8f059c9b9ca5dca19f829c95ef0a"
+
+[[lean_lib]]
+name = "Relay"

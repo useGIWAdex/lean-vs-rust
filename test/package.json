@@ -1,0 +1,1 @@
+{ "name": "lean-vs-rust-test", "private": true, "type": "module", "scripts": { "test": "node compare.mjs" }, "dependencies": { "@solana/kit": "8.7.0", "litesvm": "1.6.6" } }
